@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    min-height: 100%;
+    background-color: #FDF6EC;
+    color: #4A3728;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-parchment rounded-2xl shadow-sm border border-blush/40 p-4;
+  }
+
+  .btn-primary {
+    @apply bg-amber text-cream font-semibold rounded-xl px-6 py-3
+           shadow-md active:scale-95 transition-transform duration-100
+           select-none;
+  }
+
+  .btn-secondary {
+    @apply bg-warm text-bark font-medium rounded-xl px-5 py-2.5
+           border border-blush active:scale-95 transition-transform duration-100
+           select-none;
+  }
+
+  .btn-ghost {
+    @apply text-bark-light font-medium rounded-xl px-4 py-2
+           active:bg-warm transition-colors duration-100 select-none;
+  }
+
+  .input-field {
+    @apply bg-cream border border-blush rounded-xl px-4 py-3
+           text-bark placeholder-bark-light/60 focus:outline-none
+           focus:border-amber transition-colors w-full;
+  }
+
+  .screen {
+    @apply flex flex-col min-h-screen max-w-3xl mx-auto px-4 py-6;
+  }
+
+  .habit-checkbox {
+    @apply w-7 h-7 rounded-lg border-2 border-blush bg-cream
+           flex items-center justify-center cursor-pointer
+           active:scale-90 transition-transform duration-100 select-none;
+  }
+
+  .habit-checkbox.checked {
+    @apply bg-sage border-sage-dark;
+  }
+}
