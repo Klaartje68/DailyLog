@@ -24,7 +24,7 @@ export default function HomeScreen() {
       {/* Illustration */}
       <div className="card p-0 overflow-hidden shadow-md">
         <img
-          src="/cozy.png"
+          src={`${import.meta.env.BASE_URL}cozy.png`}
           alt="Gezellig schrijven"
           className="w-full object-cover"
           style={{ maxHeight: '220px', objectPosition: 'center 25%' }}
